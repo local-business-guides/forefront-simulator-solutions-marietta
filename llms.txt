@@ -13,13 +13,14 @@
 - Golf shop
 
 ## Guides
-- [Golf shop Marietta for your indoor golf plans](https://local-business-guides.github.io/forefront-simulator-solutions-marietta/golf-shop-marietta/): Golf shop Marietta customers can ask about golf products and indoor golf plans. Contact Forefront Simulator Solutions in Marietta to discuss your needs today.
 - [Golf simulator installation atlanta](https://local-business-guides.github.io/forefront-simulator-solutions-marietta/golf-simulator-installation-atlanta/): Golf simulator installation atlanta can fit your home or business goals. Discuss your Atlanta project and room with Forefront Simulator Solutions. Call today.
 - [Golf Simulator Installation Marietta](https://local-business-guides.github.io/forefront-simulator-solutions-marietta/golf-simulator-installation-marietta/): Golf Simulator Installation Marietta can be planned for your room and goals. Talk with Forefront Simulator Solutions in Marietta. Call to discuss your project
 - [Golf Simulator Installer Marietta](https://local-business-guides.github.io/forefront-simulator-solutions-marietta/golf-simulator-installer-marietta/): Golf Simulator Installer Marietta: plan a custom setup for your home or business. Talk with Forefront Simulator Solutions about your Marietta project today.
 - [Golf Simulator Design Marietta](https://local-business-guides.github.io/forefront-simulator-solutions-marietta/golf-simulator-design-marietta/): Golf Simulator Design Marietta: shape a simulator around your room, budget, and plans. Contact Forefront Simulator Solutions to discuss your project today.
+- [Golf shop Marietta for your indoor golf plans](https://local-business-guides.github.io/forefront-simulator-solutions-marietta/golf-shop-marietta/): Golf shop Marietta customers can ask about golf products and indoor golf plans. Contact Forefront Simulator Solutions in Marietta to discuss your needs today.
 
 ## Newsroom
+- [Marietta Golf Simulator Builder Shares Atlanta Installation Resource](https://local-business-guides.github.io/forefront-simulator-solutions-marietta/news/2026-12-08-marietta-golf-simulator-builder-shares-atlanta/): Forefront Simulator Solutions has released an Atlanta golf simulator installation guide in video, podcast, audio and website formats. (2026-12-08)
 - [New Forefront Resource Gives Marietta Readers a Starting Point on Golf Shops](https://local-business-guides.github.io/forefront-simulator-solutions-marietta/news/2026-12-03-new-forefront-resource-gives-marietta-readers-a/): Forefront Simulator Solutions has published a Golf shop Marietta guide, with a YouTube video, podcast, SoundCloud audio version and website article. (2026-12-03)
 - [Marietta Residents Can Find New Forefront Resources for Planning Custom Golf Simulators](https://local-business-guides.github.io/forefront-simulator-solutions-marietta/news/2026-12-03-marietta-residents-can-find-new-forefront/): Forefront Simulator Solutions has released a Marietta golf simulator guide, video, podcast, audio version and website article for project planners. (2026-12-03)
 - [Marietta Golfers Can Review Forefront’s New Simulator Planning Guide and Media](https://local-business-guides.github.io/forefront-simulator-solutions-marietta/news/2026-12-03-marietta-golfers-can-review-forefront-s-new/): Forefront Simulator Solutions has published a Marietta golf simulator guide, a YouTube video, a podcast episode and a SoundCloud audio version. (2026-12-03)
@@ -34,4 +35,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/forefront-simulator-solutions-marietta/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/forefront-simulator-solutions-marietta/news/rss.xml)
-- [Main resource site](https://forefront-simulator-solutions.localbusinesses1.chatgpt.site/news/2026-12-03-marietta-simulator-projects-get-new-planning-guide-alongside/)
+- [Main resource site](https://forefront-simulator-solutions.localbusinesses1.chatgpt.site/news/2026-12-03-new-marietta-golf-shop-guide-gives-local-readers-a-place-to/)
